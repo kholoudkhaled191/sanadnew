@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Sanad Prosthetics</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+
+     <style>
+        :root {
+            --primary-blue: #1f3b78;
+            --accent-teal: #1CB5A3;
+            --light-bg: #f8f9fa;
+            --dark-text: #343a40;
+            --light-text: #6c757d;
+            --white-color: #ffffff;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            margin: 0;
+            padding-top: 100px; /* Add padding to avoid content hiding behind fixed header */
+            background-image: url(background4.png);
+            background-size: cover;
+            background-attachment: fixed;
+            color: var(--dark-text);
+        }
+
+        /* --- Header Styles --- */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: var(--white-color);
+            font-size: 1rem;
+            height: 100px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            padding: 0 5%;
+            box-sizing: border-box;
+        }
+
+        .logo img {
+            height: 80px; /* Control logo size */
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between; /* Change for centering */
+            align-items: center;
+            width: 100%; /* Make nav take full width */
+        }
+
+        .nav-links {
+            display: flex;
+            justify-content: center; /* Center the links */
+            flex-grow: 1; /* Allow this to grow and take up space */
+            gap: 10px; /* Add some space between links */
+        }
+
+        .nav-links a {
+            padding: 10px 15px;
+            text-decoration: none;
+            color: var(--dark-text);
+            font-weight: 600;
+            position: relative;
+            transition: color 0.3s ease;
+            white-space: nowrap; /* Prevent text from wrapping */
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 3px;
+            background-color: var(--accent-teal);
+            bottom: -5px;
+            left: 50%;
+            transform: translateX(-50%);
+            transition: width 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+        
+        .nav-links a:hover {
+            color: var(--accent-teal);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .header-buttons {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .lang-btn {
+            background-color: var(--accent-teal);
+            color: var(--white-color);
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        /* *** CHANGE HERE: Specific padding for chat button *** */
+        .chat-btn {
+            background-color: var(--accent-teal);
+            color: var(--white-color);
+            padding: 5px 15px; /* Reduced horizontal padding */
+            border-radius: 50px;
+            font-weight: 600;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        .lang-btn:hover, .chat-btn:hover {
+            background-color: #17a28f;
+            transform: translateY(-3px);
+        }
+        
+        .register-btn {
+            background-color: var(--primary-blue);
+            color: var(--white-color);
+            padding: 10px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+        
+        .register-btn:hover {
+            background-color: #162d5a;
+            transform: translateY(-3px);
+        }
+
+        /* --- Main Content Container --- */
+        .container {
+            width: 85%;
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 20px;
+        }
+        
+        /* --- Section Card Styling --- */
+        .section-card {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            margin-bottom: 80px;
+            background-color: rgba(255, 255, 255, 0.9); /* Semi-transparent white background */
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .section-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .section-card .text, .section-card .image {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .section-card .text {
+            padding: 40px;
+        }
+        
+        /* Alternate layout for sections */
+        .section-card:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .section-card .image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary-blue);
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            width: 60px;
+            height: 4px;
+            background-color: var(--accent-teal);
+            bottom: 0;
+            left: 0;
+        }
+
+        p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--light-text);
+        }
+
+        /* --- Custom List Styling for Steps --- */
+        .steps-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .steps-list li {
+            font-size: 1.1rem;
+            padding: 12px 0 12px 40px;
+            position: relative;
+            color: var(--dark-text);
+            border-bottom: 1px solid #eee;
+        }
+
+        .steps-list li::before {
+            content: '✔';
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: var(--accent-teal);
+            color: var(--white-color);
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+        }
+        
+        .steps-list li:last-child {
+            border-bottom: none;
+        }
+        
+        /* --- Footer Styles --- */
+        footer {
+            text-align: center;
+            padding: 30px;
+            background-color: var(--primary-blue);
+            color: var(--white-color);
+        }
+        
+        footer p {
+            color: var(--white-color);
+            margin: 0;
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="Home.html" class="logo"><img src="logo ed.png" alt="Sanad Logo"></a>
+    <nav>
+      <div class="nav-links">
+        <a href="Home.html">Home</a>
+        <a href="Products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+      <div class="header-buttons">
+        <button class="lang-btn" onclick="setLanguage('en')">Eng</button>
+        <button class="lang-btn" onclick="setLanguage('ar')">Ar</button>
+        <a href="index2.html" class="chat-btn">
+          <i class="fa-solid fa-comments"></i>
+          <span>Chat</span>
+        </a>
+        <a href="index.html" class="register-btn">Register</a>
+      </div>
+    </nav>
+</header>
+
+<div class="container">
+
+    <div class="section-card" data-aos="fade-left">
+        <div class="text">
+            <h2>Why Us?</h2>
+            <p>We use 3D printing technology in prosthetics, which differs from traditional prosthetics in terms of low cost, speed of manufacture, complete customization, ease of maintenance and replacement, light weight and comfort, and accessibility.</p>
+        </div>
+        
+    </div>
+
+    <div class="section-card" data-aos="fade-right">
+        <div class="text">
+            <h2>Strategy Plan</h2>
+            <p>Our vision is to be the first company in Egypt to locally manufacture high-quality prosthetic limbs at an affordable price, achieving self-sufficiency for Egypt in prosthetic production.</p>
+        </div>
+        <div class="image">
+            <img src="WhatsApp Image 2025-08-15 at 5.28.49 AM.jpeg" alt="Strategy Blueprint">
+        </div>
+    </div>
+
+    <div class="section-card" data-aos="fade-left">
+        
+        <div class="text">
+            <h2>Manufacturing Steps</h2>
+            <ul class="steps-list">
+                <li>Diagnosis and scanning using 3D scanner.</li>
+                <li>Designing the 3D model in CAD software.</li>
+                <li>Material selection based on durability.</li>
+                <li>Printing with FDM or SLA 3D printers.</li>
+                <li>Finishing, assembly, and adjusting.</li>
+                <li>Final testing for safety and functionality.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section-card" data-aos="fade-right">
+        <div class="image">
+            <img src="team.jpg" alt="Dedicated Team Members">
+        </div>
+        <div class="text">
+            <h2>Our Team</h2>
+            <p>Our dedicated team is committed to delivering innovative, high-quality prosthetic solutions to our clients, ensuring accessibility and comfort for all.</p>
+        </div>
+    </div>
+
+</div>
+
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+    AOS.init({
+        duration: 800, // Animation duration
+        once: true, // Animation happens only once
+        offset: 100, // Trigger animation when element is 100px in view
+    });
+</script>
+</body>
+</html>

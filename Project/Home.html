@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SANAD</title>
+     
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="Home.css"/>
+</head>
+
+<body>
+    <!-----------------------------------------------------Start header------------------------------------------>
+  <header>
+    <div class="logo" ><img src="logo ed.png" >
+    </div>
+    <nav>
+      <span class="center">
+        <a href="Home.html" class="hover" >Home</a>
+        <a href="Products.html" class="hover" >Products</a>
+        <a href="about.html" class="hover" >About</a>
+        <a href="contact.html" class="hover">Contact Us</a>
+      </span>
+      
+      <div class="header-buttons">
+        <button class="lang-btn" onclick="setLanguage('en' )">Eng</button>
+        <button class="lang-btn" onclick="setLanguage('ar')">Ar</button>
+        <a href="index2.html" class="lang-btn">
+          <i class="fa-solid fa-comments"></i>
+          <span data-translate="chat_button">Chat</span>
+        </a>
+        
+        <a href="index.html" class="get-started-btn1" >Register</a>
+      </div>
+    </nav>
+  </header>
+  <!--------------------------------------------------End header------------------------------------------------------->
+
+  <!--------------------------------------------------Section 1------------------------------------------------------->
+  <section class="hero">
+    <div class="hero-text" >
+      <h1 style="font-size: 80px;">Custom</br> 3D-Printed</br> Prosthetics</h1>
+      <p style="color: black; font-size: 30px;">Affordable, tailored solutions using</br>advanced 3D printing technology</p>
+      <a href="index.html" class="get-started-btn2">Get Started</a>
+    </div>
+    
+    <div class="hero-img">
+      <div data-aos="fade-up-left"></div>
+      <img src="icon1(copy).png"robotic hand" width="500" style="padding-right: 30px; height: 650px; " />
+    </div>
+    </div>
+  </section>
+<!--------------------------------------------------Section 2------------------------------------------------------->
+  
+<section class="features">
+    <div class="feature-box">
+      <img src="Improving.jpeg" alt="mobility icon" width="300" />
+      <h3>Improving Mobility & Comfort</h3>
+      <p style="color: black;">Engineered for perfect fit and enhanced ease of movement</p>
+    </div>
+    <div class="feature-box">
+      <img src="Print.jpeg" alt="3D printer icon" width="300" />
+      <h3>Advanced 3D Printing</h3>
+      <p style="color: black;">Utilizing cutting-edge 3D printing technology for precise and durable prosthetics</p>
+    </div>
+    <div class="feature-box"   >
+      <img src="icon2.jpeg" alt="future icon" width="300" ; style=" position: relative;top: 55px; " />
+      <h3 style=" position: relative;top: 132px; " >Build a Better Future</h3>
+      <p style="color: black;  position: relative;top: 132px; " > Empowering individuals with innovative prosthetic care</p>
+    </div>
+
+  </section>
+  
+<!--------------------------------------------------Section 3------------------------------------------------------->
+  <section class="animated-cards" style="padding: 40px 10%;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            position: relative;top: 80px; margin-bottom: 200px;" 
+             
+            
+        >
+   
+    <div class="card">
+        <h2><i class="fas fa-users"></i> What is SANAD?</h2>
+        <p>
+           SANAD is dedicated to transforming lives through personalized prosthetic solutions.
+            Our commitment to innovation and quality ensures that each prosthetic is tailored
+            to the unique needs of our clients, providing them with the best possible fit and functionality.
+        </p>
+    </div>
+  </section>
+  <!--------------------------------------------------Section 4------------------------------------------------------->
+  <!----
+       <footer>
+         <p >
+          
+       <span style="font-size: large; font-weight: bolder;"> Contact Us</span> 
+      <span style=" font-size: medium;">
+      <a href="https://www.facebook.com/share/165P2B8nif/"><i class="fa-brands fa-square-facebook" style="color: black;"></i></a>
+    <a href="#"><i class="fa-brands fa-whatsapp" style="color: black;"></i></a>
+    <a href="https://www.instagram.com/sanad_20253?igsh=MXRlejNiY2VuNDZtOA=="><i class="fa-brands fa-instagram"style="color: black;"></i></a>
+    <a href="https://www.linkedin.com/company/sanad-%D8%B3%D9%86%D8%AF/"><i class="fa-brands fa-linkedin"style="color: black;"></i></a>
+    <a href="#"><i class="fa-regular fa-envelope"style="color: black;" ></i></a>
+    </span> 
+  </p>
+</footer>-->
+</body>
+<script>
+  const translations = {
+    en: {
+        chat_button: "Chat",
+        welcome_title: "Welcome to Sanad",
+        welcome_subtitle: "Your mental health support platform",
+        login_button: "Login",
+        signup_button: "Sign Up",
+        login_title: "Welcome",
+        login_subtitle: "Sign in to continue your journey",
+        login_email: "Enter email",
+        login_password: "Password",
+        signup_title: "Create Account",
+        signup_subtitle: "Join Sanad and start your journey",
+        signup_fullname: "Full Name",
+        signup_email: "Email",
+        signup_password: "Password",
+        signup_confirm_password: "Confirm Password"
+    },
+    ar: {
+        chat_button: "المحادثة",
+        welcome_title: "مرحبًا بك في سند",
+        welcome_subtitle: "منصتك لدعم الصحة النفسية",
+        login_button: "تسجيل الدخول",
+        signup_button: "إنشاء حساب",
+        login_title: "مرحبًا",
+        login_subtitle: "سجّل الدخول لمتابعة رحلتك",
+        login_email: "أدخل البريد الإلكتروني",
+        login_password: "كلمة المرور",
+        signup_title: "إنشاء حساب",
+        signup_subtitle: "انضم إلى سند وابدأ رحلتك",
+        signup_fullname: "الاسم الكامل",
+        signup_email: "البريد الإلكتروني",
+        signup_password: "كلمة المرور",
+        signup_confirm_password: "تأكيد كلمة المرور"
+    }
+};
+
+function setLanguage(lang ) {
+    localStorage.setItem("language", lang);
+    document.documentElement.lang = lang;
+    document.documentElement.dir = (lang === "ar") ? "rtl" : "ltr";
+    updateTexts();
+}
+
+function updateTexts() {
+    const lang = localStorage.getItem("language") || "en"; 
+
+    document.querySelectorAll("[data-translate]").forEach(el => {
+        const key = el.getAttribute("data-translate");
+        el.textContent = translations[lang][key];
+    });
+
+    document.querySelectorAll("[data-placeholder]").forEach(el => {
+        const key = el.getAttribute("data-placeholder");
+        el.placeholder = translations[lang][key];
+    });
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+    if (!localStorage.getItem("language")) {
+        localStorage.setItem("language", "en");
+    }
+    updateTexts();
+});
+</script>
+</html>

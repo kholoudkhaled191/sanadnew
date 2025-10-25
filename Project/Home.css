@@ -1,0 +1,242 @@
+body {
+      font-family: "Cairo Play", sans-serif;
+      margin: 0;
+      background-image: url(background4.png);
+   background-size: cover;
+      color: #1f3b78;
+      
+      
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #fff;
+      font-size: large;
+      height: 100px;
+      position: fixed;
+      width: 100%;
+      z-index: 1000;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05); 
+      padding: 0 20px; /* Add some padding to the header */
+    }
+    .logo {
+      display: flex;
+      transform: scale(0.5);
+      position: relative;
+      right: 120px;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      justify-content: space-between;
+    }
+    nav a {
+      margin-right: 30px;
+      text-decoration: none;
+      color: #1a1a1a;
+      font-weight: 500;
+    }
+    .center{
+      flex-grow: 1;
+     position: relative;right: 90px;
+      text-align: left;
+     padding-right: 60px;
+    }
+    .header-buttons {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .get-started-btn1 {
+      background-color: #1f3b78;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 50px;
+      text-decoration: none;
+    }
+    .get-started-btn2 {
+      background-color: #1CB5A3;
+      color: white;
+      padding: 15px 40px;
+      border-radius: 20px;
+      text-decoration: none;
+      position: relative;left: 30px;
+      font-size: larger;
+      position: relative;top: 30px;
+      font-size: 35px;
+    }
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 30px 90px;
+      padding-top: 120px; /* Add padding to avoid content being hidden by fixed header */
+    }
+    .hero-text {
+      max-width: 50%;
+      padding-left: 70px;
+      padding-bottom: 120px;
+    }
+    .hero-text h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    .hero-text p {
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+      margin-left: 20px;
+    }
+    .features {
+      display: flex;
+      justify-content: space-around;
+      padding: 40px;
+    }
+    .feature-box {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      width: 30%;
+      box-shadow: 0 0 10px rgba(0,0,0,0.05);
+      text-align: center;
+    }
+    .feature-box h3 {
+      margin-top: 15px;
+    }
+    .about {
+      padding: 40px;
+      text-align: center;
+    }
+    .about h2 {
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+    }
+    .about p {
+      max-width: 700px;
+      margin: 0 auto;
+      font-size: 1.1rem;
+    }
+    .contact{
+      padding: 20px;
+      text-align: center;
+    }
+
+/* أزرار الـ Chat واللغة */
+.chat-btn, .lang-btn {
+  background-color: #1CB5A3;
+  color: white;
+  padding: 0.6rem 1rem;
+  border-radius: 50px;
+  font-weight: 500;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: var(--shadow, 0 2px 6px rgba(0,0,0,0.1));
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.chat-btn:hover, .lang-btn:hover {
+  background-color: #17a28f;
+  transform: translateY(-2px);
+}
+
+
+/* --- تعديل روابط الهيدر لإضافة خط عند الوقوف عليها --- */
+.hover  {
+  padding-bottom: 5px; 
+  position: relative; 
+  text-decoration: none; 
+  color: #1a1a1a;
+  transition: color 0.3s ease; 
+}
+
+.hover::after {
+  content: ''; 
+  position: absolute; 
+  width: 0; 
+  height: 2px; 
+  background-color: #1CB5A3; 
+  bottom: 0; 
+  left: 0; 
+  transition: width 0.3s ease-in-out; 
+}
+
+.hover:hover::after {
+  width: 100%; 
+}
+
+.hover:hover {
+    color: #1CB5A3;
+}
+
+
+
+/* keyframes لتعريف حركة الدخول من اليسار */
+@keyframes slideInFromLeft {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* تطبيق الحركة على صورة اليد */
+.hero-img img {
+  animation: slideInFromLeft 1.2s ease-out forwards;
+}
+
+.features{
+  .clickable-div {
+            background: linear-gradient(135deg, #3498db, #2c3e50);
+            color: white;
+            padding: 40px;
+            margin: 20px;
+            border-radius: 10px;
+            text-align: center;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .clickable-div:active {
+            transform: translateY(-20px);
+        }
+        
+        h2 {
+            margin-bottom: 15px;
+        }
+        
+        p {
+            margin-bottom: 20px;
+        }
+}
+footer {
+    background-color: white;
+    color: #1f3b78;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 50px;
+}
+
+
+        .card {
+            background-color: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+            font-size: 1rem;
+            line-height: 1.7;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }

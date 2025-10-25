@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Below-Knee Amputation</title>
+
+  <!-- Same fonts used in Page 1 -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    /* ====== SAME GLOBAL STYLES AS PAGE 1 ====== */
+    body{
+      font-family:'Poppins','Cairo',sans-serif;
+      margin:0; padding:0;
+      background-color:#f4f8f9; color:#333;
+      background-image: url(background4.png);
+   background-size: cover;
+    }
+    
+
+    section{
+      padding:40px 10%;
+      display:flex; flex-wrap:wrap; gap:40px; align-items:center;
+      position: relative;top: 50px;
+    }
+    .text-content{ flex:1 1 400px; }
+    .text-content h2{ color:#009688; font-weight:600; margin-bottom:12px; }
+    .text-content p{ line-height:1.7; margin-bottom:15px; }
+    .text-content ul{ padding-left:20px; margin:0 0 15px; }
+    .text-content li{ margin-bottom:8px; }
+
+    .image-container{ flex:1 1 350px; text-align:center; }
+    .image-container img{
+      max-width:100%; border-radius:15px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    @media (max-width:768px){
+      section{ flex-direction:column; text-align:center; }
+    }
+   header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #fff;
+      font-size: medium;
+      height: 100px;
+      position: fixed;
+      width: 100%;
+      z-index: 1000;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05); 
+      padding: 0 20px; /* Add some padding to the header */
+    }
+    .logo {
+      display: flex;
+      transform: scale(0.5);
+      position: relative;
+      right: 120px;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      justify-content: space-between;
+    }
+    nav a {
+      margin-right: 30px;
+      text-decoration: none;
+      color: #1a1a1a;
+      font-weight: 500;
+    }
+    .center{
+      flex-grow: 1;
+     position: relative;right: 90px;
+      text-align: left;
+     padding-right: 60px;
+    }
+    .header-buttons {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .get-started-btn1 {
+      background-color: #1f3b78;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 50px;
+      text-decoration: none;
+    }
+    /* أزرار الـ Chat واللغة */
+.chat-btn, .lang-btn {
+  background-color: #1CB5A3;
+  color: white;
+  padding: 0.6rem 1rem;
+  border-radius: 50px;
+  font-weight: 500;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: var(--shadow, 0 2px 6px rgba(0,0,0,0.1));
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.chat-btn:hover, .lang-btn:hover {
+  background-color: #17a28f;
+  transform: translateY(-2px);
+}
+
+    .get-started-btn2 {
+      background-color: #1CB5A3;
+      color: white;
+      padding: 15px 40px;
+      border-radius: 20px;
+      text-decoration: none;
+      position: relative;left: 30px;
+      font-size: larger;
+      position: relative;top: 30px;
+      font-size: 35px;
+    }
+    .hover  {
+  padding-bottom: 5px; /* نضيف مسافة صغيرة تحت النص لإعطاء مساحة للخط */
+  position: relative; /* ضروري لكي يعمل الخط الذي سنضيفه بشكل صحيح بالنسبة للكلمة */
+  text-decoration: none; /* للتأكد من إزالة أي خطوط افتراضية */
+  color: #1a1a1a;
+  transition: color 0.3s ease; /* لجعل لون النص يتغير بسلاسة عند الوقوف عليه */
+}
+
+/* 2. ننشئ الخط نفسه وهو مخفي في البداية */
+.hover::after {
+  content: ''; /* هذا السطر ضروري دائمًا لإنشاء العنصر الزائف */
+  position: absolute; /* يجعل الخط يتحرك بالنسبة للكلمة نفسها */
+  width: 0; /* في البداية، عرض الخط صفر (مخفي) */
+  height: 2px; /* هنا نحدد سماكة الخط */
+  background-color: #1CB5A3; /* لون الخط (استخدمت اللون الأخضر المميز في موقعك) */
+  bottom: 0; /* نضع الخط في أسفل الكلمة مباشرة */
+  left: 0; /* نجعل الخط يبدأ من اليسار */
+  transition: width 0.3s ease-in-out; /* سرعة حركة ظهور الخط عند الوقوف على الكلمة */
+}
+
+/* 3. نظهر الخط عند الوقوف بالماوس على الكلمة */
+.hover :hover::after {
+  width: 100%; /* عند الوقوف بالماوس، يصبح عرض الخط 100% ليغطي الكلمة بالكامل */
+}
+
+/* (اختياري) يمكنك أيضاً تغيير لون الكلمة نفسها عند الوقوف عليها لتتناسق مع لون الخط */
+.hover:hover {
+    color: #1CB5A3;
+}
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo" ><img src="logo ed.png" >
+    </div>
+    <nav>
+      <span class="center">
+        <a href="Home.html" class="hover" >Home</a>
+        <a href="Products.html" class="hover" >Products</a>
+        <a href="about.html" class="hover" >About</a>
+        <a href="contact.html" class="hover">Contact Us</a>
+      </span>
+      
+      <div class="header-buttons">
+        <button class="lang-btn" onclick="setLanguage('en' )">Eng</button>
+        <button class="lang-btn" onclick="setLanguage('ar')">Ar</button>
+        <a href="index2.html" class="lang-btn">
+          <i class="fa-solid fa-comments"></i>
+          <span data-translate="chat_button">Chat</span>
+        </a>
+        
+        <a href="index.html" class="get-started-btn1" >Register</a>
+      </div>
+    </nav>
+  </header>
+
+  <section>
+    <!-- النص بنفس ترتيب Page 1 -->
+    <div class="text-content">
+      <h2>Definition</h2>
+      <p>Surgical removal of the lower leg below the knee, preserving the knee joint.</p>
+
+      <h2>Causes</h2>
+      <ul>
+        <li>Diabetes complications</li>
+        <li>Trauma</li>
+        <li>Vascular disease</li>
+        <li>Severe infection</li>
+      </ul>
+
+      <h2>Functional Impact</h2>
+      <p>Easier mobility compared to above-knee amputation, with better walking efficiency.</p>
+
+      <h2>Rehabilitation</h2>
+      <p>Emphasis on knee preservation, muscle strengthening, and prosthetic training.</p>
+    </div>
+
+    <!-- مكان الصورة بنفس مظهر Page 1 -->
+    <div class="image-container">
+      <!-- استبدلي src باسم صورة تحت الركبة -->
+      <img src="trans lower.jpeg" alt="Below-Knee Prosthesis">
+    </div>
+  </section>
+
+</body>
+</html>

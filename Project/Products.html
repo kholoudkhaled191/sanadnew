@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+    <link rel="stylesheet" href="Products.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <header>
+    <div class="logo" ><img src="logo ed.png" >
+    </div>
+    <nav>
+      <span class="center">
+        <a href="Home.html" class="hover" >Home</a>
+        <a href="Products.html" class="hover" >Products</a>
+        <a href="about.html" class="hover" >About</a>
+        <a href="contact.html" class="hover">Contact Us</a>
+      </span>
+      
+      <div class="header-buttons">
+        <button class="lang-btn" onclick="setLanguage('en' )">Eng</button>
+        <button class="lang-btn" onclick="setLanguage('ar')">Ar</button>
+        <a href="index2.html" class="lang-btn">
+          <i class="fa-solid fa-comments"></i>
+          <span data-translate="chat_button">Chat</span>
+        </a>
+        
+        <a href="index.html" class="get-started-btn1" >Register</a>
+      </div>
+    </nav>
+  </header>
+
+<a href="advert.html" class="new-banner">
+    <span class="new-badge">New</span> Discover our latest products!
+</a>
+
+
+
+  
+    <div class="container">
+        <!-- Search Section -->
+        <div class="search-section">
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Search..." id="searchInput">
+                
+            </div>
+
+           <div class="sort-buttons">
+    <button class="sort-btn active" data-sort="upper">Upper Limb</button>
+    <button class="sort-btn" data-sort="lower">Lower Limb</button>
+    <button class="sort-btn" data-sort="all">Show All</button>
+</div>
+
+           
+
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 75%"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Loading Animation -->
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <p>جاري التحميل...</p>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="products-grid" id="productsGrid">
+            <div class="product-card" data-name="Transhumeral (above-elbow) Upper Limb" data-limb-type="upper">
+                <img src="imageااا.png" alt="Lightweight Hand" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Transhumeral (above-elbow) Upper Limb</h3>
+                    
+                    <p class="product-price"></p>
+                    
+                    <a href="Upper Limb Prosthesis (Transhumeral – Above Elbow).html">
+                    <button class="view-details-btn" >Show details</button>
+                    </a>
+                </div>
+            </div>
+
+            <div class="product-card" data-name="Transradial(below-elbow) Upper Limb" data-limb-type="upper">
+                <img src="transra(belo-elbow) upper.jpeg" alt="Advanced Grip Hand" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Transradial(below-elbow) Upper Limb</h3>
+                    
+                    <p class="product-price"></p>
+                     <a href="Transradial (Below-Elbow) Upper.html">
+                         <button class="view-details-btn" >Show details</button>
+                    </a>
+                </div>
+            </div>
+
+            <div class="product-card" data-name="Partial hand prostheses Upper Limb" data-limb-type="upper">
+                <img src="Partial hand.jpeg" alt="Basic Prosthetic Arm" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Partial hand prostheses Upper Limb</h3>
+                    
+                    <p class="product-price"></p>
+                    <a href="Partial Hand .html">
+                    <button class="view-details-btn" >Show details</button>
+                    </a>
+                </div>
+            </div>
+
+            <div class="product-card" data-name="Transfemoral(above-knee) Lower Limp" data-limb-type="lower">
+                <img src="transfem lower.jpeg" alt="Smart Prosthetic Hand" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Transfemoral(above-knee) Lower Limp</h3>
+        
+                    <p class="product-price"></p>
+                    <a href="Transfemoral (Above-Knee Amputation).html">
+                    <button class="view-details-btn" >Show details</button>
+                    </a>
+                </div>
+            </div>
+              <div class="product-card" data-name="Basic Prosthetic Arm" data-limb-type="lower">
+                <img src="trans lower.jpeg" alt="Basic Prosthetic Arm" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Transtibial(below-knee) Lower Limp</h3>
+                    
+                    <p class="product-price"></p>
+                    <a href="trantibial_knee.html">
+                    <button class="view-details-btn" >Show details</button>
+                    </a>
+                </div>
+            </div>
+
+            <div class="product-card" data-name="Partial Foot amputations Lower Limp" data-limb-type="lower">
+                <img src="partfoot.jpeg" alt="Basic Prosthetic Arm" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Partial Foot amputations Lower Limp</h3>
+                    
+                    <p class="product-price"></p>
+                    <a href="Partial Foot Amputations.html">
+                    <button class="view-details-btn" >Show details</button>
+                    </a>
+                </div>
+            </div>
+
+              
+         
+
+
+
+
+
+        </div>
+   
+<div class="feedback-section">
+    <a href="Feedback.html" class="feedback-btn">
+        <i class="fas fa-comment-dots"></i> Your Feedback
+    </a>
+</div>
+    
+
+    <script>
+        
+
+        // Initialize product elements
+        document.addEventListener('DOMContentLoaded', function() {
+            const productCards = document.querySelectorAll('.product-card');
+            productCards.forEach((card, index) => {
+                if (products[index]) {
+                    products[index].element = card;
+                }
+            });
+            updateAveragePrice();
+        });
+
+        // Search functionality
+        document.getElementById('searchInput').addEventListener('input', function(e) {
+            const searchTerm = e.target.value.toLowerCase();
+            filterProducts(searchTerm);
+        });
+
+        // Sort functionality
+        document.querySelectorAll('.sort-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                // Remove active class from all buttons
+                document.querySelectorAll('.sort-btn').forEach(b => b.classList.remove('active'));
+                // Add active class to clicked button
+                this.classList.add('active');
+                
+                const sortType = this.getAttribute('data-sort');
+                sortProducts(sortType);
+            });
+        });
+
+        function filterProducts(searchTerm) {
+            const productCards = document.querySelectorAll('.product-card');
+            let visibleProducts = [];
+
+            productCards.forEach(card => {
+                const productName = card.getAttribute('data-name').toLowerCase();
+                if (productName.includes(searchTerm)) {
+                    card.style.display = 'block';
+                    const price = parseInt(card.getAttribute('data-price'));
+                    visibleProducts.push(price);
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+
+            updateAveragePrice(visibleProducts);
+        }
+
+       function sortProducts(sortType) {
+    const grid = document.getElementById('productsGrid');
+    const cards = Array.from(grid.children);
+
+    if (sortType === 'upper' || sortType === 'lower') {
+        cards.forEach(card => {
+            if (card.getAttribute('data-limb-type') === sortType) {
+                card.style.display = 'block';
+            } else {
+                card.style.display = 'none';
+            }
+        });
+    } else if (sortType === 'all') {
+        cards.forEach(card => card.style.display = 'block');
+    }
+}
+
+
+        function updateAveragePrice(visiblePrices = null) {
+            let prices;
+            if (visiblePrices) {
+                prices = visiblePrices;
+            } else {
+                const visibleCards = Array.from(document.querySelectorAll('.product-card')).filter(card => 
+                    card.style.display !== 'none'
+                );
+                prices = visibleCards.map(card => parseInt(card.getAttribute('data-price')));
+            }
+
+            if (prices.length > 0) {
+                const average = prices.reduce((sum, price) => sum + price, 0) / prices.length;
+                document.getElementById('averagePrice').textContent = `$${average.toFixed(2)}`;
+            } else {
+                document.getElementById('averagePrice').textContent = '$0.00';
+            }
+        }
+
+        
+
+        // Add smooth scroll animation for better UX
+        function smoothScrollTo(element) {
+            element.scrollIntoView({
+                behavior: 'smooth',
+                block: 'center'
+            });
+        }
+
+        // Add keyboard navigation
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Enter' && document.activeElement.classList.contains('search-input')) {
+                const firstVisibleCard = document.querySelector('.product-card[style*="block"], .product-card:not([style*="none"])');
+                if (firstVisibleCard) {
+                    smoothScrollTo(firstVisibleCard);
+                }
+            }
+        });
+
+        // Add touch support for mobile
+        let touchStartY = 0;
+        document.addEventListener('touchstart', function(e) {
+            touchStartY = e.touches[0].clientY;
+        });
+
+        document.addEventListener('touchend', function(e) {
+            const touchEndY = e.changedTouches[0].clientY;
+            const diff = touchStartY - touchEndY;
+            
+            if (Math.abs(diff) > 50) {
+                // Swipe detected - could add swipe navigation here
+            }
+        });
+
+        document.addEventListener('DOMContentLoaded', function() {
+    const banner = document.querySelector('.new-banner');
+    
+    // إخفاء تلقائي بعد 5 ثواني
+    setTimeout(() => {
+        banner.style.display = 'none';
+    }, 5000);
+    
+    // لإعادة العرض عند الحاجة (اختياري)
+    localStorage.removeItem('bannerHidden');
+});
+    </script>
+</body>
+</html>

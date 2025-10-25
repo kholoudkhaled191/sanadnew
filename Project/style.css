@@ -1,0 +1,411 @@
+
+:root {
+    --primary: #1F3B78;
+    --accent: #1CB5A3;
+    --accent-light: #d6f5f2;
+    --neutral: #FFFFFF;
+    --text-dark: #2a2a2a;
+    --text-light: #6c757d;
+    --shadow: 0 4px 20px rgba(0,0,0,0.1);
+    --transition: all 0.3s ease;
+}
+
+* {
+    
+    
+    font-family: "Cairo Play", sans-serif;
+}
+
+
+
+.container {
+    background-color: var(--neutral);
+    border-radius: 16px;
+    padding: 2rem;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    position: relative;
+    margin: 20px auto;
+}
+
+.container.hidden {
+    display: none;
+}
+
+/* Back button positioned top right */
+.back-button {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    cursor: pointer;
+    color: var(--text-light);
+    font-size: 1.2rem;
+    transition: var(--transition);
+    z-index: 10;
+}
+
+.back-button:hover {
+    color: var(--accent);
+}
+
+.logo {
+    width: 120px;
+    margin-bottom: 1.5rem;
+}
+
+h1 {
+    color: var(--primary);
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.subtitle {
+    color: var(--text-light);
+    margin-bottom: 2rem;
+    font-size: 0.9rem;
+}
+
+.btn-group {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.btn {
+    padding: 0.8rem;
+    border-radius: 8px;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font-size: 0.95rem;
+}
+
+.btn.accent {
+    background-color: var(--accent);
+    color: var(--neutral);
+}
+
+.btn.primary {
+    background-color: var(--accent);
+    color: var(--neutral);
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Forms */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.input-group {
+    position: relative;
+}
+
+.input-group i {
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-light);
+    font-size: 1rem;
+}
+
+.input-group input {
+    width: 80%;
+    padding: 0.8rem 1rem 0.8rem 3rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    transition: var(--transition);
+    outline: none;
+}
+
+.input-group input:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px var(--accent-light);
+}
+
+/* Footer */
+.footer {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: flex;
+    gap: 15px;
+    font-size: 1.5rem;
+}
+
+.footer a {
+    color: var(--primary);
+    transition: var(--transition);
+}
+
+.footer a:hover {
+    color: var(--accent);
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.container {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+
+
+
+ body {
+      font-family: "Cairo Play", sans-serif;
+      margin: 0;
+      background-image: url(background4.png);
+   background-size: cover;
+      color: #1f3b78;
+      
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #fff;
+      font-size: large;
+      height: 80px;
+      
+      width: 100%;
+      z-index: 1000;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05); 
+      padding: 0 20px; /* Add some padding to the header */
+      
+      
+    }
+    .logo {
+      display: flex;
+      transform: scale(0.5);
+      position: relative;
+      right: 50px;
+      top: 10px;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      justify-content: space-between;
+    }
+    nav a {
+      margin-right: 30px;
+      text-decoration: none;
+      color: #1a1a1a;
+      font-weight: 500;
+    }
+    .center{
+      flex-grow: 1;
+     position: relative;left: 280px;
+      text-align: left;
+     padding-right: 60px;
+    }
+    .header-buttons {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .get-started-btn1 {
+      background-color: #1f3b78;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 50px;
+      text-decoration: none;
+    }
+    /* أزرار الـ Chat واللغة */
+.chat-btn, .lang-btn {
+  background-color: #1CB5A3;
+  color: white;
+  padding: 0.6rem 1rem;
+  border-radius: 50px;
+  font-weight: 500;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: var(--shadow, 0 2px 6px rgba(0,0,0,0.1));
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.chat-btn:hover, .lang-btn:hover {
+  background-color: #17a28f;
+  transform: translateY(-2px);
+}
+
+    .get-started-btn2 {
+      background-color: #1CB5A3;
+      color: white;
+      padding: 15px 40px;
+      border-radius: 20px;
+      text-decoration: none;
+      position: relative;left: 30px;
+      font-size: larger;
+      position: relative;top: 30px;
+      font-size: 35px;
+    }
+     
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 30px 90px;
+      
+    
+    }
+    .hero-text {
+      max-width: 50%;
+      padding-left: 70px;
+      padding-bottom: 120px;
+    }
+    .hero-text h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    .hero-text p {
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+      margin-left: 20px;
+    }
+    .features {
+      display: flex;
+      justify-content: space-around;
+      padding: 40px;
+    }
+    .feature-box {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      width: 30%;
+      box-shadow: 0 0 10px rgba(0,0,0,0.05);
+      text-align: center;
+    }
+    .feature-box h3 {
+      margin-top: 15px;
+    }
+    .about {
+      padding: 40px;
+      text-align: center;
+    }
+    .about h2 {
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+    }
+    .about p {
+      max-width: 700px;
+      margin: 0 auto;
+      font-size: 1.1rem;
+    }
+    .contact{
+      padding: 20px;
+      text-align: center;
+     
+      
+    }
+  .top-right-buttons-row {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end; /* لمحاذاة الأزرار إلى اليمين */
+  align-items: center;
+  padding: 10px 20px;
+  position: relative; /* يمكنك إزالتها إذا لم تكن ضرورية */
+  padding-top: 120px; /* لإضافة مساحة علوية تساوي ارتفاع الهيدر + مسافة إضافية */
+  padding-right: 90px; /* ليتوافق مع محاذاة باقي المحتوى */
+}
+
+
+/* أزرار الـ Chat */
+.chat-btn {
+  background-color: #1CB5A3;
+  color: white;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  font-weight: 500;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: var(--shadow, 0 2px 6px rgba(0,0,0,0.1));
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.chat-btn:hover {
+  background-color: #17a28f;
+  transform: translateY(-2px);
+}
+
+/* أزرار اللغة */
+.lang-btn {
+  background-color: #1CB5A3;
+  color: white;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: var(--shadow, 0 2px 6px rgba(0,0,0,0.1));
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.lang-btn:hover {
+  background-color: #17a28f;
+  transform: translateY(-2px);
+}
+.hover  {
+  padding-bottom: 5px; 
+  position: relative; 
+  text-decoration: none; 
+  color: #1a1a1a;
+  transition: color 0.3s ease; 
+}
+
+.hover::after {
+  content: ''; 
+  position: absolute; 
+  width: 0; 
+  height: 2px; 
+  background-color: #1CB5A3; 
+  bottom: 0; 
+  left: 0; 
+  transition: width 0.3s ease-in-out; 
+}
+
+.hover:hover::after {
+  width: 100%; 
+}
+
+.hover:hover {
+    color: #1CB5A3;
+}
+

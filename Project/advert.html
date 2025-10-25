@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Glovix Landing Animation</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0A2342, #1CB5A3);
+            color: #fff;
+            overflow-x: hidden;
+        }
+        header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #fff;
+      font-size: large;
+      height: 100px;
+      position: fixed;
+      width: 100%;
+      z-index: 1000;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05); 
+      padding: 0 20px; /* Add some padding to the header */
+    }
+    .logo {
+      display: flex;
+      transform: scale(0.5);
+      position: relative;
+      right: 120px;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      justify-content: space-between;
+    }
+    nav a {
+      margin-right: 30px;
+      text-decoration: none;
+      color: #1a1a1a;
+      font-weight: 500;
+    }
+    .center{
+      flex-grow: 1;
+     position: relative;right: 90px;
+      text-align: left;
+     padding-right: 60px;
+    }
+    .header-buttons {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .get-started-btn1 {
+      background-color: #1f3b78;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 50px;
+      text-decoration: none;
+    }
+    .get-started-btn2 {
+      background-color: #1CB5A3;
+      color: white;
+      padding: 15px 40px;
+      border-radius: 20px;
+      text-decoration: none;
+      position: relative;left: 30px;
+      font-size: larger;
+      position: relative;top: 30px;
+      font-size: 35px;
+    }
+        .landing {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 40px;
+        }
+        h1 {
+            margin-bottom: 20px;
+            font-size: 2.8rem;
+            text-shadow: 0 2px 6px rgba(0,0,0,0.3);
+        }
+        .image-container {
+            max-width: 400px;
+            max-height: 400px;
+            overflow: hidden;
+            border-radius: 20px;
+            border: 6px solid #fff;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.35);
+            opacity: 0;
+            transform: translateY(60px);
+            transition: opacity 1s ease, transform 1s ease;
+            background-color: #fff;
+        }
+        .image-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        button {
+            padding: 14px 32px;
+            font-size: 18px;
+            margin-top: 25px;
+            cursor: pointer;
+            background-color: #1CB5A3;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+        button:hover {
+            background-color: #0A2342;
+            transform: scale(1.05);
+        }
+        .show-image .image-container {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .chat-btn, .lang-btn {
+  background-color: #1CB5A3;
+  color: white;
+  padding: 0.6rem 1rem;
+  border-radius: 50px;
+  font-weight: 500;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: var(--shadow, 0 2px 6px rgba(0,0,0,0.1));
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.chat-btn:hover, .lang-btn:hover {
+  background-color: #17a28f;
+  transform: translateY(-2px);
+}
+
+
+
+
+
+
+  
+    </style>
+</head>
+<body>
+   <header>
+    <div class="logo" ><img src="logo ed.png" >
+    </div>
+    <nav>
+      <span class="center">
+        <a href="Home.html" class="hover" >Home</a>
+        <a href="Products.html" class="hover" >Products</a>
+        <a href="about.html" class="hover" >About</a>
+        <a href="contact.html" class="hover">Contact Us</a>
+      </span>
+      
+      <div class="header-buttons">
+        <button style="position: relative;bottom: 10px;"  class="lang-btn" onclick="setLanguage('en' )">Eng</button>
+        <button style="position: relative;bottom: 10px;" class="lang-btn" onclick="setLanguage('ar')">Ar</button>
+        <a href="index2.html" class="lang-btn">
+          <i class="fa-solid fa-comments"></i>
+          <span data-translate="chat_button">Chat</span>
+        </a>
+        
+        <a href="index.html" class="get-started-btn1" >Register</a>
+      </div>
+    </nav>
+  </header>
+    <div class="landing" id="landing">
+        <h1>Glovix Prosthetic Gloves</h1>
+        <div class="image-container" id="imageContainer">
+            <img src="e23e066f-19e1-4ade-8c80-234b5bb65f68.jpg" alt="Glove" height="50px" width="50px" />
+        </div>
+        <button id="discoverBtn">Discover</button>
+    </div>
+
+    <script>
+        const landing = document.getElementById('landing');
+        const discoverBtn = document.getElementById('discoverBtn');
+
+        discoverBtn.addEventListener('click', () => {
+            landing.classList.add('show-image');
+        });
+    </script>
+</body>
+</html>

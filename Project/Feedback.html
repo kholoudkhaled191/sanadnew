@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Glovix Feedback Form</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        body {
+           
+      font-family: "Cairo Play", sans-serif;
+      margin: 0;
+      background-image: url(background4.png);
+   background-size: cover;
+      color: #1f3b78;
+        }
+         header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #fff;
+      font-size: large;
+      height: 100px;
+      position: fixed;
+      width: 100%;
+      z-index: 1000;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05); 
+      padding: 0 20px; /* Add some padding to the header */
+    }
+    .logo {
+      display: flex;
+      transform: scale(0.5);
+      position: relative;
+      right: 120px;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      justify-content: space-between;
+    }
+    nav a {
+      margin-right: 30px;
+      text-decoration: none;
+      color: #1a1a1a;
+      font-weight: 500;
+    }
+    .center{
+      flex-grow: 1;
+     position: relative;right: 90px;
+      text-align: left;
+     padding-right: 30px;
+     align-items: center;
+     justify-content: center;
+    }
+    .header-buttons {
+      display: flex;
+      align-items: center;
+      gap: 1px;
+      
+    }
+    .get-started-btn1 {
+      background-color: #1f3b78;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 50px;
+      text-decoration: none;
+    }
+      .chat-btn, .lang-btn {
+  background-color: #1CB5A3;
+  color: white;
+  padding: 0.6rem 1rem;
+  border-radius: 50px;
+  font-weight: 500;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: var(--shadow, 0 2px 6px rgba(0,0,0,0.1));
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+  
+}
+
+.chat-btn:hover, .lang-btn:hover {
+  background-color: #17a28f;
+  transform: translateY(-2px);
+}
+
+
+/* --- تعديل روابط الهيدر لإضافة خط عند الوقوف عليها --- */
+.hover  {
+  padding-bottom: 5px; 
+  position: relative; 
+  text-decoration: none; 
+  color: #1a1a1a;
+  transition: color 0.3s ease; 
+}
+
+.hover::after {
+  content: ''; 
+  position: absolute; 
+  width: 0; 
+  height: 2px; 
+  background-color: #1CB5A3; 
+  bottom: 0; 
+  left: 0; 
+  transition: width 0.3s ease-in-out; 
+}
+
+.hover:hover::after {
+  width: 100%; 
+}
+
+.hover:hover {
+    color: #1CB5A3;
+}
+
+       
+        .feedback-form {
+            background: #fff;
+            color: #1F3B78;
+            padding: 50px;
+            border-radius: 18px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            max-width: 400px;
+            width: 100%;
+           
+        }
+        .feedback-form h2 {
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+        select, textarea, button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+        textarea {
+            resize: none;
+            height: 100px;
+        }
+        button {
+            background-color: #1CB5A3;
+            color: #fff;
+            border: none;
+            font-weight: bold;
+            margin-top: 20px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+        button:hover {
+            background-color: #1F3B78;
+            transform: scale(1.05);
+        }
+        .form-wrapper {
+  min-height: calc(100vh - 100px); /* ارتفاع الشاشة ناقص الهيدر */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 100px; /* عشان ما تدخلش تحت الهيدر */
+}
+
+        
+    </style>
+</head>
+<body>
+     <!-----------------------------------------------------Start header------------------------------------------>
+  <header>
+    <div class="logo" ><img src="logo ed.png" >
+    </div>
+    <nav>
+      <span class="center">
+        <a href="Home.html" class="hover" >Home</a>
+        <a href="Products.html" class="hover" >Products</a>
+        <a href="about.html" class="hover" >About</a>
+        <a href="contact.html" class="hover">Contact Us</a>
+      </span>
+      
+      <span class="header-buttons" >
+      <span style="position: relative;left: 20px; display:flex">
+        <a class="lang-btn" tyle="position: relative;left: 20px; display:flex"  onclick="setLanguage('en')" >Eng</a>
+        <a class="lang-btn"  onclick="setLanguage('ar')">Ar</a></span>
+        <a href="index2.html" class="lang-btn">
+          <i class="fa-solid fa-comments"></i>
+          <span data-translate="chat_button">Chat</span>
+        </a>
+        
+        <a href="index.html" class="get-started-btn1" >Register</a>
+      </span>
+    </nav>
+  </header>
+    <div class="form-wrapper">
+    <form class="feedback-form">
+        <h2>Your feedback</h2>
+        <label for="productType">Choose</label>
+        <select id="productType" name="productType" required>
+            <option value="">choose please</option>
+            <option value="lower-limb">Lower Limb (Legs & Feet)</option>
+            <option value="upper-limb">Upper Limb (Arms & Hands)</option>
+            <option value="gloves">Gloves</option>
+        </select>
+
+        <label for="feedback">WE NEED TO KNOW YOUR FEEDBACK</label>
+        <textarea id="feedback" name="feedback" placeholder="write here" required></textarea>
+<a href="about.html"><button type="submit">SEND</button></a>
+        
+    </form>
+    </div>
+</body>
+</html>

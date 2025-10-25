@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Partial Hand Prostheses</title>
+
+  <!-- نفس الخطوط -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body{
+      font-family:'Poppins','Cairo',sans-serif;
+      margin:0; padding:0;
+      background-image: url(background4.png);
+      background-color:#f4f8f9; color:#333;
+    }
+  header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #fff;
+      font-size: medium;
+      height: 100px;
+      position: fixed;
+      width: 100%;
+      z-index: 1000;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05); 
+      padding: 0 20px; /* Add some padding to the header */
+    }
+    .logo {
+      display: flex;
+      transform: scale(0.5);
+      position: relative;
+      right: 120px;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      justify-content: space-between;
+    }
+    nav a {
+      margin-right: 30px;
+      text-decoration: none;
+      color: #1a1a1a;
+      font-weight: 500;
+    }
+    .center{
+      flex-grow: 1;
+     position: relative;right: 90px;
+      text-align: left;
+     padding-right: 60px;
+    }
+    .header-buttons {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .get-started-btn1 {
+      background-color: #1f3b78;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 50px;
+      text-decoration: none;
+    }
+    /* أزرار الـ Chat واللغة */
+.chat-btn, .lang-btn {
+  background-color: #1CB5A3;
+  color: white;
+  padding: 0.6rem 1rem;
+  border-radius: 50px;
+  font-weight: 500;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: var(--shadow, 0 2px 6px rgba(0,0,0,0.1));
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.chat-btn:hover, .lang-btn:hover {
+  background-color: #17a28f;
+  transform: translateY(-2px);
+}
+
+    .get-started-btn2 {
+      background-color: #1CB5A3;
+      color: white;
+      padding: 15px 40px;
+      border-radius: 20px;
+      text-decoration: none;
+      position: relative;left: 30px;
+      font-size: larger;
+      position: relative;top: 30px;
+      font-size: 35px;
+    }
+    section{
+      padding:40px 10%;
+      display:flex; flex-wrap:wrap; gap:40px; align-items:center;
+      position: relative;top: 50px;
+    }
+    .text-content{ flex:1 1 400px; }
+    .text-content h2{ color:#009688; font-weight:600; margin-bottom:12px; }
+    .text-content p{ line-height:1.7; margin-bottom:15px; }
+    .text-content ul{ padding-left:20px; margin:0 0 15px; }
+    .text-content li{ margin-bottom:8px; }
+
+    .image-container{ flex:1 1 350px; text-align:center; }
+    .image-container img{
+      max-width:100%; border-radius:15px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    @media (max-width:768px){
+      section{ flex-direction:column; text-align:center; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo" ><img src="logo ed.png" >
+    </div>
+    <nav>
+      <span class="center">
+        <a href="Home.html" class="hover" >Home</a>
+        <a href="Products.html" class="hover" >Products</a>
+        <a href="about.html" class="hover" >About</a>
+        <a href="contact.html" class="hover">Contact Us</a>
+      </span>
+      
+      <div class="header-buttons">
+        <button class="lang-btn" onclick="setLanguage('en' )">Eng</button>
+        <button class="lang-btn" onclick="setLanguage('ar')">Ar</button>
+        <a href="index2.html" class="lang-btn">
+          <i class="fa-solid fa-comments"></i>
+          <span data-translate="chat_button">Chat</span>
+        </a>
+        
+        <a href="index.html" class="get-started-btn1" >Register</a>
+      </div>
+    </nav>
+  </header>
+  <section>
+    <!-- النص -->
+    <div class="text-content">
+      <h2>Definition</h2>
+      <p>Partial hand prostheses are designed for individuals who have lost one or more fingers, part of the palm, or a combination of both, while still retaining a portion of their hand.</p>
+
+      <h2>Design Variations</h2>
+      <ul>
+        <li>Simple cosmetic devices that restore the appearance of the hand.</li>
+        <li>Functional prostheses that help with grasping and manipulating objects.</li>
+        <li>Custom-made designs to fit the specific needs of the user.</li>
+      </ul>
+
+      <h2>Customization</h2>
+      <p>These prostheses are tailored to match the remaining anatomy and functional goals of the individual, ensuring both comfort and usability.</p>
+    </div>
+
+    <!-- مكان الصورة -->
+    <div class="image-container">
+      <!-- استبدلي src بصورة مناسبة -->
+      <img src="Partial hand.jpeg" alt="Partial Hand Prosthesis">
+    </div>
+  </section>
+   <script>
+  // كائنات الترجمة
+  const translations = {
+    en: {
+      page_title: "Partial Hand Prostheses",
+      home: "Home",
+      products: "Products",
+      about: "About",
+      contact_us: "Contact Us",
+      chat_button: "Chat",
+      register: "Register",
+      definition_title: "Definition",
+      definition_text: "Partial hand prostheses are designed for individuals who have lost one or more fingers, part of the palm, or a combination of both, while still retaining a portion of their hand.",
+      design_title: "Design Variations",
+      design_point1: "Simple cosmetic devices that restore the appearance of the hand.",
+      design_point2: "Functional prostheses that help with grasping and manipulating objects.",
+      design_point3: "Custom-made designs to fit the specific needs of the user.",
+      customization_title: "Customization",
+      customization_text: "These prostheses are tailored to match the remaining anatomy and functional goals of the individual, ensuring both comfort and usability."
+    },
+    ar: {
+      page_title: "أطراف صناعية جزئية لليد",
+      home: "الرئيسية",
+      products: "المنتجات",
+      about: "من نحن",
+      contact_us: "اتصل بنا",
+      chat_button: "الدردشة",
+      register: "تسجيل",
+      definition_title: "التعريف",
+      definition_text: "تصمم الأطراف الصناعية الجزئية لليد للأشخاص الذين فقدوا إصبعًا أو أكثر، أو جزءًا من راحة اليد، أو مزيجًا من الاثنين معًا، مع الاحتفاظ بجزء من يدهم.",
+      design_title: "تصميمات متنوعة",
+      design_point1: "أجهزة تجميلية بسيطة تعيد مظهر اليد.",
+      design_point2: "أطراف صناعية وظيفية تساعد في الإمساك بالأشياء والتعامل معها.",
+      design_point3: "تصميمات مخصصة تناسب الاحتياجات الخاصة للمستخدم.",
+      customization_title: "التخصيص",
+      customization_text: "يتم تصميم هذه الأطراف الصناعية لتتناسب مع البنية المتبقية والأهداف الوظيفية للفرد، مما يضمن الراحة وسهولة الاستخدام."
+    }
+  };
+
+  // دالة تغيير اللغة
+  function setLanguage(lang) {
+    document.documentElement.lang = lang;
+    document.title = translations[lang].page_title;
+    
+    // ترجمة جميع العناصر
+    document.querySelectorAll('[data-translate]').forEach(element => {
+      const key = element.getAttribute('data-translate');
+      if (translations[lang][key]) {
+        element.textContent = translations[lang][key];
+      }
+    });
+    
+    // حفظ اللغة المفضلة
+    localStorage.setItem('preferredLanguage', lang);
+  }
+
+  // تحميل اللغة المفضلة عند فتح الصفحة
+  document.addEventListener('DOMContentLoaded', function() {
+    const savedLang = localStorage.getItem('preferredLanguage') || 'en';
+    setLanguage(savedLang);
+  });
+  </script>
+
+
+
+</body>
+</html>
